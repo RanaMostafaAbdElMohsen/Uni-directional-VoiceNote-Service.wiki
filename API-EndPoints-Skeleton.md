@@ -7,8 +7,9 @@ Documentation of API Endpoints Skeleton
 });
 
 - router.get('/signin',customercontroller.signin);
+
 /* GET driver page. */
-router.get('/', function(req, res, next) {
+- router.get('/', function(req, res, next) {
   var username=req.query.username;
   res.render('Driver', { user: username });
 });
