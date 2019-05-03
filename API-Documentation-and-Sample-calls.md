@@ -6,21 +6,21 @@ APIs used from
 
 
 Sample Calls:
-var connection = new RTCMultiConnection();
-connection.session = {
+- var connection = new RTCMultiConnection();
+- connection.session = {
     audio: true,
     video: false,
     data: true
  };
 
-connection.mediaConstraints = {
+- connection.mediaConstraints = {
      audio: true,
      video: false,
      data: true
  };
-connection.openOrJoin(id);
+- connection.openOrJoin(id);
 
-connection.onmessage = function(event) {
+- connection.onmessage = function(event) {
 
 }
 
