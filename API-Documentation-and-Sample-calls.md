@@ -21,6 +21,5 @@ Sample Calls:
 - connection.openOrJoin(id);
 
 - connection.onmessage = function(event) {
-
-}
+ };
 
