@@ -1,13 +1,13 @@
 **# This Wiki is to document API and Sample calls**
 
-# APIs used 
+## APIs used 
 - Referenced from Record RTC library
 - Referenced RTC Multi connection library
 - APIs to redirect html pages 
 - APIs to interface with database
 
 
-# Sample API Calls:
+## Sample API Calls:
 
 **Login Page to sign up as a Customer/Driver**
 
