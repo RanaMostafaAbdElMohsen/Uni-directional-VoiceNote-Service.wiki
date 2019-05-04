@@ -1,14 +1,17 @@
 #_**Documentation of API Endpoints Skeleton**_
 
-`var connection = new RTCMultiConnection();`
-
+**Connection Initialization**
 ```
+`var connection = new RTCMultiConnection();`
+```
+
 `connection.session = {`
     `audio: true,`
     `video: false,`
     `data: true`
  `};`
 ```
+
 ```
  `connection.mediaConstraints = {`
      `audio: true,`
@@ -16,8 +19,10 @@
      `data: true`
  `};`
 ```
-
+**Open or joining room**
 `connection.openOrJoin(id);`
+
+**When customer/client receives a msg**
 
 `connection.onmessage = function(event) {};`
 
