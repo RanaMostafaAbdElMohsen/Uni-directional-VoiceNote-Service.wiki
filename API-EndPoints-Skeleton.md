@@ -39,7 +39,8 @@ $.ajax(
             }
         });
 ```
-** Update customer status if he/she rode **
+**Update customer status if he/she rode**
+
 ```
  $.ajax(
             { url: "/journey/updatecuststatus", 
