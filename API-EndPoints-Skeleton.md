@@ -20,6 +20,7 @@
  `};`
 ```
 **Open or joining room**
+
 `connection.openOrJoin(id);`
 
 **When customer/client receives a msg**
