@@ -1,44 +1,64 @@
-Documentation of API Endpoints Skeleton
+_**Documentation of API Endpoints Skeleton**_
 
-- var connection = new RTCMultiConnection();
-- connection.session = {
-    audio: true,
-    video: false,
-    data: true
- };
+`var connection = new RTCMultiConnection();`
 
-- connection.mediaConstraints = {
-     audio: true,
-     video: false,
-     data: true
- };
-- connection.openOrJoin(id);
+`connection.session = {`
+    `audio: true,`
+    `video: false,`
+    `data: true`
+ `};`
 
-- connection.onmessage = function(event) {};
+ `connection.mediaConstraints = {`
+     `audio: true,`
+     `video: false,`
+     `data: true`
+ `};`
+`connection.openOrJoin(id);`
 
-- router.get('/', function(req, res, next) {
-  var username=req.query.username;
-  res.render('customer', { user: username });
-});
+`connection.onmessage = function(event) {};`
 
-- router.get('/signin',customercontroller.signin);
+## Find Room id of a journey
+```
+`$.ajax(`
+            `{ url: "/journey/findroomid", `
+            `method: "GET",`
+            `data: {username:username},`
+            `async: false,`
+            `success: function(resp) {`
+            `roomid=resp[0].roomid;`
+            `}`
+        `});`
+```
+## Update customer status if he/she rode 
+```
+` $.ajax(`
+            `{ url: "/journey/updatecuststatus", `
+            `method: "POST",`
+            `data: {username:document.getElementById("username").innerHTML,`
+             `roomid:document.getElementById("room").value`
+             `},`
+            `success: function(resp) {`
+            `}`
+        `});`
+```
 
-- router.get('/', function(req, res, next) {
-  var username=req.query.username;
-  res.render('Driver', { user: username });
-});
+## Adding Voice notes
+```
+$.ajax(
+                { url: "/vn/addvn", 
+                method: "POST",
+                async:false,
+                data: {
+                    username:document.getElementById("username").innerHTML,
+                    url:url
+                },
+                success: function(resp) {
+                    id=resp;
+                }
+            });
+```
 
-- router.get('/signin',drivercontroller.signin);
-- router.get('/', function(req, res, next) {
-  res.render('homepage', { title: 'Express' });
-});
-- router.get('/findroomid',journeycontroller.findroomid);
-- router.get('/findjourneys',journeycontroller.findjourneys);
-- router.get('/subscribejourney',journeycontroller.subscribejourney);
-- router.post('/updatecuststatus',journeycontroller.updatecuststatus);
-- router.get('/retrievecuststatus',journeycontroller.retrievecuststatus);
-
-- router.post('/addvn',voicecontroller.addvn);
+##  Get from database voice note ID and insert it to played voicenote table
 ```
 `$.ajax(`
                 `{ url: "/vn/addplayedvn", `
@@ -54,5 +74,17 @@ Documentation of API Endpoints Skeleton
                 `}`
             `});`
 ```
-- router.post('/listenedtovn',voicecontroller.listened);
-- router.get('/retrievelisteners',voicecontroller.retrievelisteners);
+
+# Post request if username listened to voicenote
+```
+`$.ajax(`
+                    `{ url: "/vn/listenedtovn", `
+                    `method: "POST",`
+                    `data: {`
+                        `username:document.getElementById("username").innerHTML,`
+                        `id:counter`
+                    `},`
+                    `success: function(resp) {`
+                    `}`
+                `});`
+```
