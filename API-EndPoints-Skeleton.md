@@ -39,6 +39,19 @@ Documentation of API Endpoints Skeleton
 - router.get('/retrievecuststatus',journeycontroller.retrievecuststatus);
 
 - router.post('/addvn',voicecontroller.addvn);
-- router.post('/addplayedvn',voicecontroller.addplayedvn);
+``
+$.ajax(
+                { url: "/vn/addplayedvn", 
+                method: "POST",
+                data: {
+                    username:document.getElementById("username").innerHTML,
+                    url:url
+                },
+                async:false,
+                success: function(resp) {
+                    counter=resp;
+                }
+            });
+``
 - router.post('/listenedtovn',voicecontroller.listened);
 - router.get('/retrievelisteners',voicecontroller.retrievelisteners);
