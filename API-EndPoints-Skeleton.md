@@ -4,7 +4,7 @@
 ```
 `var connection = new RTCMultiConnection();`
 ```
-
+```
 `connection.session = {`
     `audio: true,`
     `video: false,`
