@@ -1,4 +1,4 @@
-_**Documentation of API Endpoints Skeleton**_
+#_**Documentation of API Endpoints Skeleton**_
 
 `var connection = new RTCMultiConnection();`
 
@@ -17,7 +17,7 @@ _**Documentation of API Endpoints Skeleton**_
 
 `connection.onmessage = function(event) {};`
 
-## Find Room id of a journey
+**Find Room id of a journey**
 ```
 `$.ajax(`
             `{ url: "/journey/findroomid", `
@@ -29,7 +29,7 @@ _**Documentation of API Endpoints Skeleton**_
             `}`
         `});`
 ```
-## Update customer status if he/she rode 
+** Update customer status if he/she rode **
 ```
 ` $.ajax(`
             `{ url: "/journey/updatecuststatus", `
@@ -42,7 +42,7 @@ _**Documentation of API Endpoints Skeleton**_
         `});`
 ```
 
-## Adding Voice notes
+**Adding Voice notes**
 ```
 $.ajax(
                 { url: "/vn/addvn", 
@@ -58,7 +58,7 @@ $.ajax(
             });
 ```
 
-##  Get from database voice note ID and insert it to played voicenote table
+**Get from database voice note ID and insert it to played voicenote table**
 ```
 `$.ajax(`
                 `{ url: "/vn/addplayedvn", `
@@ -74,8 +74,7 @@ $.ajax(
                 `}`
             `});`
 ```
-
-# Post request if username listened to voicenote
+**Post request if username listened to voicenote**
 ```
 `$.ajax(`
                     `{ url: "/vn/listenedtovn", `
