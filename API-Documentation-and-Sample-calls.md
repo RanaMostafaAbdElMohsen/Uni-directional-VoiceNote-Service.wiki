@@ -20,9 +20,8 @@ Sample Calls:
  };
 - connection.openOrJoin(id);
 
-- connection.onmessage = function(event) {
- };
-/* GET customer page. */
+- connection.onmessage = function(event) {};
+
 - router.get('/', function(req, res, next) {
   var username=req.query.username;
   res.render('customer', { user: username });
@@ -30,19 +29,15 @@ Sample Calls:
 
 - router.get('/signin',customercontroller.signin);
 
-/* GET driver page. */
 - router.get('/', function(req, res, next) {
   var username=req.query.username;
   res.render('Driver', { user: username });
 });
 
 - router.get('/signin',drivercontroller.signin);
-
- /* GET home page. */
 - router.get('/', function(req, res, next) {
   res.render('homepage', { title: 'Express' });
 });
-
 - router.get('/findroomid',journeycontroller.findroomid);
 - router.get('/findjourneys',journeycontroller.findjourneys);
 - router.get('/subscribejourney',journeycontroller.subscribejourney);
