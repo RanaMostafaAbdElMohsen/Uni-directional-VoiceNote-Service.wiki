@@ -3,7 +3,6 @@
 ## APIs used 
 - Referenced from Record RTC library
 - Referenced RTC Multi connection library
-- APIs to redirect html pages 
 - APIs to interface with database
 
 
