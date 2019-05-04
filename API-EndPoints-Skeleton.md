@@ -2,17 +2,21 @@
 
 `var connection = new RTCMultiConnection();`
 
+```
 `connection.session = {`
     `audio: true,`
     `video: false,`
     `data: true`
  `};`
-
+```
+```
  `connection.mediaConstraints = {`
      `audio: true,`
      `video: false,`
      `data: true`
  `};`
+```
+
 `connection.openOrJoin(id);`
 
 `connection.onmessage = function(event) {};`
