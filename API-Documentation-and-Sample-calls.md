@@ -57,3 +57,39 @@ Update that customer rode to specific trip change it to 1 if he rode
 https://localhost:3000/customer/journey/updatecuststatus
 ```
 
+## Retrieve Customer Status
+
+Retrieve customer status
+```
+https://localhost:3000/customer/journey/retrievecuststatus
+```
+
+## Add voicenotes
+
+Add voicenotes insert them to database
+```
+https://localhost:3000/customer/voicenote/addvn
+```
+
+## Add voicenote played
+
+Add voicenote  that has been played
+```
+https://localhost:3000/customer/voicenote/addplayedvn
+```
+
+## Listened to voicenote
+
+Client listened to voicenote
+```
+https://localhost:3000/customer/voicenote/listenedtovn
+```
+
+## Retrieve number of listeners
+
+Retrieve number of listeners for specific vn so driver would know number
+```
+https://localhost:3000/customer/voicenote/retrievelisteners
+```
+
+```
